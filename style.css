@@ -1,0 +1,135 @@
+:root {
+  color-scheme: dark;
+  --bg: #0a0b0d;
+  --panel: #111318;
+  --text: #f3efe7;
+  --muted: rgba(243, 239, 231, 0.72);
+  --gold: #c6a75e;
+  --line: #8f939b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: "Manrope", sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at top left, rgba(198, 167, 94, 0.16), transparent 28%),
+    linear-gradient(180deg, #14161c 0%, var(--bg) 52%, #060708 100%);
+}
+
+.page-shell {
+  min-height: 100vh;
+  padding: clamp(1.5rem, 3vw, 3rem);
+}
+
+.hero {
+  max-width: 44rem;
+  margin-bottom: 3rem;
+}
+
+.eyebrow {
+  margin: 0 0 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.78rem;
+  color: var(--gold);
+}
+
+h1 {
+  margin: 0;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(3.25rem, 10vw, 6.4rem);
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+}
+
+.intro {
+  max-width: 34rem;
+  margin: 1.25rem 0 0;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.card-grid {
+  display: grid;
+  gap: 1.5rem;
+  max-width: 28rem;
+}
+
+.card {
+  position: relative;
+  min-height: 18rem;
+  padding: 2rem;
+  border-radius: 1.2rem;
+  background: rgba(17, 19, 24, 0.86);
+  backdrop-filter: blur(10px);
+  outline: none;
+}
+
+.card:focus-visible {
+  box-shadow: 0 0 0 1px rgba(198, 167, 94, 0.5);
+}
+
+.card-content {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.card-kicker {
+  margin: 0;
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.72rem;
+}
+
+.card h2 {
+  margin: 0;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 2.2rem;
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+
+.card p:last-child {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+[data-card] {
+  position: relative;
+}
+
+.card-border {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.card-border-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+[data-card] .card-border-svg.base {
+  opacity: 0;
+}
+
+[data-card].is-base-ready .card-border-svg.base {
+  opacity: 1;
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guillotine Dual Line Draw</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Cormorant+Garamond:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <script defer src="./guillotine-dual-line-draw.min.js"></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="hero">
+        <p class="eyebrow">Webflow-ready SVG draw interaction</p>
+        <h1>Guillotine Dual Line Draw</h1>
+        <p class="intro">
+          Hover the card to trace a warm draw line over a cool structural border.
+        </p>
+      </header>
+
+      <section class="card-grid">
+        <article class="card" data-card tabindex="0">
+          <div class="card-content">
+            <p class="card-kicker">Threshold</p>
+            <h2>Cut line / dual pass</h2>
+            <p>
+              The draw layer animates over the base geometry using copied SVG paths
+              and staggered start offsets.
+            </p>
+          </div>
+
+          <div class="card-border" aria-hidden="true">
+            <svg class="card-border-svg base" viewBox="0 0 420 280" preserveAspectRatio="none">
+              <path
+                d="M18 28 H382 Q402 28 402 48 V232 Q402 252 382 252 H38 Q18 252 18 232 V70 Q18 50 38 50 H220"
+                stroke="#8f939b"
+                stroke-width="2"
+                fill="none"
+              />
+            </svg>
+            <svg class="card-border-svg draw" viewBox="0 0 420 280" preserveAspectRatio="none"></svg>
+          </div>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
